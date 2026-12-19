@@ -1,0 +1,12 @@
+[package]
+name = "grasp-weird"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "orienteering"
+
+[dependencies]
+fixedbitset = "0.5.7"
+grid = "1.0.1"
+rand = { version = "0.10.2", default-features = false, features = ["std"] }
