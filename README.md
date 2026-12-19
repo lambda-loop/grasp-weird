@@ -1,5 +1,7 @@
 # GRASP Weird
 
+Este repositório é um **protótipo exploratório** da ideia de aplicar o sorteio 50/25/25 em diferentes pontos de decisão de variantes de GRASP para o *Orienteering Problem*. O histórico público do projeto serve como registro datado da proposta e de sua autoria, caso surjam dúvidas sobre a origem da ideia. Os experimentos são preliminares e servem para decidir rapidamente se vale a pena investir em uma implementação e em uma avaliação mais completas.
+
 Base em Rust para carregar instâncias do Orienteering Problem, avaliar rotas e comparar variantes de GRASP. O projeto traz as 89 instâncias clássicas em `data/` e as 344 instâncias da OPLib em `OPLib/`. As referências dos acervos estão em [data/README.org](data/README.org).
 
 ## Linha de comando
