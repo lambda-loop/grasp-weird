@@ -367,7 +367,8 @@ submit_jobs() {
     fi
     command -v sbatch >/dev/null || fail 'sbatch indisponível. Use --prepare ou --local sem SLURM.'
     [[ -r $run_dir/jobs.tsv ]] || fail "Manifesto de submissões ausente em $run_dir."
-    exec {jobs_lock}< "$run_dir/jobs.tsv"
+    # O flock exclusivo em NFS precisa de um descritor aberto para escrita.
+    exec {jobs_lock}>> "$run_dir/.submit.lock"
     flock -x "$jobs_lock" || fail "Falha ao bloquear o manifesto de submissões em $run_dir."
     first=1
     {
